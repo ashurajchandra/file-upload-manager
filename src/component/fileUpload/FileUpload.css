@@ -1,0 +1,26 @@
+.file-lists{
+  
+        padding: 20px;
+        margin: 100px 100px;
+        width: 80%;
+}
+
+.file-item-wrapper{
+        height: 100px;
+        padding: 10px;
+}
+
+.file-item-container {
+    display: flex;
+    width: 50%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.drop-zone-container{
+    padding: 20px;
+    border: 2px dotted #aaa;
+    cursor: pointer;
+    text-align: center;
+
+}
